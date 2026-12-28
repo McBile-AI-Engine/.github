@@ -3,6 +3,12 @@
 <a href="https://mcbile.app" target="_blank">
   <img src="./mcbile-logo.svg" alt="MCBILE • AI-powered apps" width="340">
 </a>
+<br>
+<br>
+
+![Total Contributions](https://img.shields.io/badge/Total%20Contributions-4%2C618-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
+![Total Stars](https://img.shields.io/badge/Stars-41-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
+
 </div>
 
 ---
@@ -150,8 +156,10 @@ Our focus is on solving real business and operational problems through clean arc
 | **[Visionary](https://mcbile.app/playbook-aic)** | AI knowledge library and orchestration layer for prompts, workflows, and structured decision support | Python, Shell, AI tooling |
 | **[Cheese Runner](https://cheese.promo)** | 3D browser game experience with interactive gameplay, world logic, and arcade mechanics | React, TypeScript, Vite, Three.js |
 
----
+</div>
 
-### Built for clarity, scale, and iteration.
+<div align="center">
+
+## Built for clarity, scale, and iteration.
 
 </div>
